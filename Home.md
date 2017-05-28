@@ -1,13 +1,22 @@
 # Autonomous Turret Toy Thing Wiki
 
-### Prototype
-#### Hardware In Progress
-* Servo Directions
+### Prototype/Proof of Concept
+
+#### Hardware
+##### In Progress
 * Rotary To Adjust Threshold
 
-##### Hardware Complete
-* lcd hooked up to display information
+##### Complete
+* lcd hooked up
 * dual speakers hooked up to determine left or right
 * button to reset information
 * LED to indicate if threshold has been exceeded
 * Box built to house components
+* Servo hooked in
+
+#### Software
+##### In Progress
+* servo pointing
+* rotary to adjust threshold on the fly
+
+##### Complete
