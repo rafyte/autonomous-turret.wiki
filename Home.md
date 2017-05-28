@@ -16,7 +16,11 @@
 
 #### Software
 ##### In Progress
-* servo pointing
+* servo pointing in direction 
 * rotary to adjust threshold on the fly
 
 ##### Complete
+* very basic algorithm to tell where sound came from
+* lcd displays helpful information usually
+* button reset general data
+* led lights up when threshold is exceeded
