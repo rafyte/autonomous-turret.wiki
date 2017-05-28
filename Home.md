@@ -16,6 +16,7 @@
 
 #### Software
 ##### In Progress
+* cleaning the code/commenting stuff
 * servo pointing in direction 
 
 ##### Complete
